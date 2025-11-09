@@ -23,7 +23,7 @@ const Vinil_microperforado= () => {
       color: selectedColor,
       size: selectedSize,
       quantity: quantity,
-      image: 'https://m.media-amazon.com/images/I/61-gPGG7umL._UF894,1000_QL80_.jpg',
+      image: 'https://http2.mlstatic.com/D_NQ_NP_973559-MLM75850492405_042024-O-vinil-microperforado-impreso-impresion-alta-resolucion-148m.webp',
       category: 'playera'
     };
     
@@ -51,7 +51,7 @@ const Vinil_microperforado= () => {
       <main>
         <div className="container-img">
           <img
-            src="https://m.media-amazon.com/images/I/61-gPGG7umL._UF894,1000_QL80_.jpg"
+            src="https://http2.mlstatic.com/D_NQ_NP_973559-MLM75850492405_042024-O-vinil-microperforado-impreso-impresion-alta-resolucion-148m.webp"
             alt="Taza personalizada"
           />
         </div>

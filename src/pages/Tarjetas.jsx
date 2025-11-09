@@ -23,7 +23,7 @@ const Tarjetas = () => {
       color: selectedColor,
       size: selectedSize,
       quantity: quantity,
-      image: 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80',
+      image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTa5JTmh3JSb_lKRLGJe-k1PmPYTe31aZxVQ&s',
       category: 'sudadera'
     };
     
@@ -51,7 +51,7 @@ const Tarjetas = () => {
       <main>
         <div className="container-img">
           <img
-            src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTa5JTmh3JSb_lKRLGJe-k1PmPYTe31aZxVQ&s"
             alt="Sudadera personalizada"
           />
         </div>

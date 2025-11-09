@@ -19,11 +19,11 @@ const Rompecabezas= () => {
     const product = {
       id: `playera-${selectedColor}-${selectedSize}`,
       name: 'Taza Personalizada',
-      price: 60.00,
+      price: 80.00,
       color: selectedColor,
       size: selectedSize,
       quantity: quantity,
-      image: 'https://m.media-amazon.com/images/I/61-gPGG7umL._UF894,1000_QL80_.jpg',
+      image: 'https://scontent.fpbc2-1.fna.fbcdn.net/v/t39.30808-6/481288141_1114198347170182_7299241080853807211_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeF_XaqxLdzjwj3SrHwId4mTwTK1g6DCEFHBMrWDoMIQUc8vIVdFy9vrnIoyvaKCUGgJ2Ij0Mt5YwMjrgj-H0Qz9&_nc_ohc=RN9_wiw-GgcQ7kNvwHLXIdk&_nc_oc=AdnaP-TUsCIMBeorInkm86QdNGS-w6EZyZ5G2H0ylkopTbgS6XZ8NsSgNs0ADlMScIkddjv8WNcdeFrUpiGVIut6&_nc_zt=23&_nc_ht=scontent.fpbc2-1.fna&_nc_gid=2vaCgb3RYCiZ8J79tvEauw&oh=00_AffqVPP4pymeAIq64ACVjtmWTlns1fv7DYbk14jceVOQSw&oe=68E78BE7',
       category: 'playera'
     };
     
@@ -51,14 +51,14 @@ const Rompecabezas= () => {
       <main>
         <div className="container-img">
           <img
-            src="https://m.media-amazon.com/images/I/61-gPGG7umL._UF894,1000_QL80_.jpg"
+            src="https://scontent.fpbc2-1.fna.fbcdn.net/v/t39.30808-6/481288141_1114198347170182_7299241080853807211_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeF_XaqxLdzjwj3SrHwId4mTwTK1g6DCEFHBMrWDoMIQUc8vIVdFy9vrnIoyvaKCUGgJ2Ij0Mt5YwMjrgj-H0Qz9&_nc_ohc=RN9_wiw-GgcQ7kNvwHLXIdk&_nc_oc=AdnaP-TUsCIMBeorInkm86QdNGS-w6EZyZ5G2H0ylkopTbgS6XZ8NsSgNs0ADlMScIkddjv8WNcdeFrUpiGVIut6&_nc_zt=23&_nc_ht=scontent.fpbc2-1.fna&_nc_gid=2vaCgb3RYCiZ8J79tvEauw&oh=00_AffqVPP4pymeAIq64ACVjtmWTlns1fv7DYbk14jceVOQSw&oe=68E78BE7"
             alt="Taza personalizada"
           />
         </div>
         
         <div className="container-info-product">
           <div className="container-price">
-            <span>$60.00 MXN</span>
+            <span>$80.00 MXN</span>
           </div>
 
           <div className="container-details-product">

@@ -71,11 +71,9 @@ const Playera_sublimable= () => {
                 onChange={(e) => setSelectedColor(e.target.value)}
               >
                 <option value="">Escoge una opción</option>
-                <option value="rojo">Rojo</option>
+            
                 <option value="blanco">Blanco</option>
-                <option value="beige">Beige</option>
-                <option value="negro">Negro</option>
-                <option value="azul">Azul</option>
+             
               </select>
             </div>
             

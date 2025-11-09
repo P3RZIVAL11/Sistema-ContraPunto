@@ -23,7 +23,7 @@ const Bolsa_tergal = () => {
       color: selectedColor,
       size: selectedSize,
       quantity: quantity,
-      image: 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80',
+      image: 'https://http2.mlstatic.com/D_NQ_NP_726088-MLM72040126096_102023-O.webp',
       category: 'sudadera'
     };
     
@@ -46,24 +46,23 @@ const Bolsa_tergal = () => {
         <h1>Contrapunto Creativos</h1>
       </header>
 
-      <div className="container-title">SUDADERA PERSONALIZADA</div>
-
+      <div className="container-title">DULCERO PERSONALIZADO</div>
       <main>
         <div className="container-img">
           <img
-            src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+            src="https://http2.mlstatic.com/D_NQ_NP_726088-MLM72040126096_102023-O.webp"
             alt="Sudadera personalizada"
           />
         </div>
         
         <div className="container-info-product">
           <div className="container-price">
-            <span>$350.00 MXN</span>
+            <span>$35.00 MXN</span>
           </div>
 
           <div className="container-details-product">
             <div className="form-group">
-              <label htmlFor="colour">Color</label>
+              <label htmlFor="colour">Color de Aza</label>
               <select 
                 name="colour" 
                 id="colour"
@@ -72,7 +71,7 @@ const Bolsa_tergal = () => {
               >
                 <option value="">Escoge una opción</option>
                 <option value="negra">Negra</option>
-                <option value="gris">Gris</option>
+                <option value="gris">Rosado</option>
                 <option value="azul">Azul Marino</option>
                 <option value="roja">Roja</option>
                 <option value="verde">Verde Olivo</option>
@@ -80,7 +79,7 @@ const Bolsa_tergal = () => {
             </div>
             
             <div className="form-group">
-              <label htmlFor="size">Talla</label>
+              <label htmlFor="size">Piezas</label>
               <select 
                 name="size" 
                 id="size"
@@ -88,11 +87,9 @@ const Bolsa_tergal = () => {
                 onChange={(e) => setSelectedSize(e.target.value)}
               >
                 <option value="">Escoge una opción</option>
-                <option value="ch">CH</option>
-                <option value="m">M</option>
-                <option value="g">G</option>
-                <option value="xg">XG</option>
-                <option value="xxg">XXG</option>
+                <option value="ch">12</option>
+                <option value="m">25</option>
+               
               </select>
             </div>
 
@@ -133,12 +130,11 @@ const Bolsa_tergal = () => {
             
             {descriptionOpen && (
               <div className="text-description">
-                <p><strong>Sudadera premium con capucha</strong></p>
-                <p>• Material: 80% algodón, 20% poliéster</p>
-                <p>• Forro polar interior suave y cálido</p>
-                <p>• Capucha con cordón ajustable</p>
-                <p>• Bolsillo tipo canguro frontal</p>
-                <p>• Personalización en espalda y pecho</p>
+                <p><strong>Dulcero Pesonalizado</strong></p>
+                <p>• Medida: 12 x 17 cm</p>
+                <p>• Material: 100% poliéster</p>
+                <p>• Tela tergal strech</p>
+                <p>• Personalización frente</p>
               </div>
             )}
           </div>
@@ -154,10 +150,9 @@ const Bolsa_tergal = () => {
             
             {infoOpen && (
               <div className="text-additional-information">
-                <p>• Ideal para clima frío y uso casual</p>
+                <p>• Ideal para todo tipo de eventos</p>
                 <p>• Costuras reforzadas para mayor durabilidad</p>
-                <p>• Disponible con y sin cremallera</p>
-                <p>• Mínimo de personalización: 5 piezas</p>
+                <p>• Mínimo de personalización: 12 piezas</p>
                 <p>• Tiempo de producción: 3-5 días hábiles</p>
               </div>
             )}

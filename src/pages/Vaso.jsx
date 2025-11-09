@@ -19,11 +19,11 @@ const Vaso = () => {
     const product = {
       id: `playera-${selectedColor}-${selectedSize}`,
       name: 'Vaso personalizado',
-      price: 60.00,
+      price: 22.00,
       color: selectedColor,
       size: selectedSize,
       quantity: quantity,
-      image: 'https://m.media-amazon.com/images/I/61-gPGG7umL._UF894,1000_QL80_.jpg',
+      image: 'https://64.media.tumblr.com/721f3dc0103e17713229451c1bbcb21c/07910cee5e8c0b42-92/s1280x1920/b42e26817e3f09e00d6eece8da87a80ec464176d.jpg',
       category: 'playera'
     };
     
@@ -46,19 +46,19 @@ const Vaso = () => {
         <h1>Contrapunto Creativos</h1>
       </header>
 
-      <div className="container-title">TAZA</div>
+      <div className="container-title">VASO</div>
 
       <main>
         <div className="container-img">
           <img
-            src="https://m.media-amazon.com/images/I/61-gPGG7umL._UF894,1000_QL80_.jpg"
+            src="https://64.media.tumblr.com/721f3dc0103e17713229451c1bbcb21c/07910cee5e8c0b42-92/s1280x1920/b42e26817e3f09e00d6eece8da87a80ec464176d.jpg"
             alt="Taza personalizada"
           />
         </div>
         
         <div className="container-info-product">
           <div className="container-price">
-            <span>$60.00 MXN</span>
+            <span>$22.00 MXN</span>
           </div>
 
           <div className="container-details-product">
@@ -73,14 +73,14 @@ const Vaso = () => {
                 <option value="">Escoge una opción</option>
                 <option value="rojo">Rojo</option>
                 <option value="blanco">Blanco</option>
-                <option value="beige">Beige</option>
+                <option value="beige">Verde</option>
                 <option value="negro">Negro</option>
                 <option value="azul">Azul</option>
               </select>
             </div>
             
             <div className="form-group">
-              <label htmlFor="size">Talla</label>
+              <label htmlFor="size">Impresión</label>
               <select 
                 name="size" 
                 id="size"
@@ -88,11 +88,9 @@ const Vaso = () => {
                 onChange={(e) => setSelectedSize(e.target.value)}
               >
                 <option value="">Escoge una opción</option>
-                <option value="xch">XCH</option>
-                <option value="ch">CH</option>
-                <option value="m">M</option>
-                <option value="g">G</option>
-                <option value="xg">XG</option>
+                <option value="xch">Una tinta</option>
+                <option value="ch">A todo color</option>
+              
               </select>
             </div>
 

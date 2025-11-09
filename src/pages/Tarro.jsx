@@ -23,7 +23,7 @@ const Tarro = () => {
       color: selectedColor,
       size: selectedSize,
       quantity: quantity,
-      image: 'https://m.media-amazon.com/images/I/61-gPGG7umL._UF894,1000_QL80_.jpg',
+      image: 'https://scontent.fpbc2-1.fna.fbcdn.net/v/t39.30808-6/480569873_1112965337293483_1162937351770934789_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeEUNuln-q_CJupNoNKbc0YUynVL1TzspmHKdUvVPOymYYTHnOnxTmoEw8K81ltPksN89porCyDoZ6YhDes6dFeL&_nc_ohc=Q5gd8tOITNUQ7kNvwE38I2k&_nc_oc=Adm509ZYeIPiYVUj_QeFrStZaJoT_QlNf1Za6qrnIS0Dd8srNa9lhYPWoH_sD7_55wtojoqo4xGBh0SQITBV5oWj&_nc_zt=23&_nc_ht=scontent.fpbc2-1.fna&_nc_gid=MTshknmFLSgjgpaM8HXw5Q&oh=00_Aff2PTC9oVIBTakSHjTWKhRB_ntyqIJTRvp5mGpWm3MLnQ&oe=68E77B0A',
       category: 'playera'
     };
     
@@ -51,7 +51,7 @@ const Tarro = () => {
       <main>
         <div className="container-img">
           <img
-            src="https://m.media-amazon.com/images/I/61-gPGG7umL._UF894,1000_QL80_.jpg"
+            src="https://scontent.fpbc2-1.fna.fbcdn.net/v/t39.30808-6/480569873_1112965337293483_1162937351770934789_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeEUNuln-q_CJupNoNKbc0YUynVL1TzspmHKdUvVPOymYYTHnOnxTmoEw8K81ltPksN89porCyDoZ6YhDes6dFeL&_nc_ohc=Q5gd8tOITNUQ7kNvwE38I2k&_nc_oc=Adm509ZYeIPiYVUj_QeFrStZaJoT_QlNf1Za6qrnIS0Dd8srNa9lhYPWoH_sD7_55wtojoqo4xGBh0SQITBV5oWj&_nc_zt=23&_nc_ht=scontent.fpbc2-1.fna&_nc_gid=MTshknmFLSgjgpaM8HXw5Q&oh=00_Aff2PTC9oVIBTakSHjTWKhRB_ntyqIJTRvp5mGpWm3MLnQ&oe=68E77B0A"
             alt="Taza personalizada"
           />
         </div>

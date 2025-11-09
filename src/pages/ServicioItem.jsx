@@ -13,6 +13,7 @@ const ServicioItem = () => {
     'taza': 'Tazas Personalizadas',
     'volantes': 'Volantes Publicitarios',
     'invitaciones': 'Invitaciones Personalizadas',
+    'carpeta': 'Carpetas Personalizadas'
     // Agrega mas mapeos
   };
 

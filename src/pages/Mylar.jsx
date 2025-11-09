@@ -23,7 +23,7 @@ const Mylar = () => {
       color: selectedColor,
       size: selectedSize,
       quantity: quantity,
-      image: 'https://m.media-amazon.com/images/I/61-gPGG7umL._UF894,1000_QL80_.jpg',
+      image: 'https://woove.mx/assets/files/products/img/9578/woove_ETIQMAYLAR_1700609668_2.png',
       category: 'playera'
     };
     
@@ -46,12 +46,12 @@ const Mylar = () => {
         <h1>Contrapunto Creativos</h1>
       </header>
 
-      <div className="container-title">TAZA</div>
+      <div className="container-title">MYLAR</div>
 
       <main>
         <div className="container-img">
           <img
-            src="https://m.media-amazon.com/images/I/61-gPGG7umL._UF894,1000_QL80_.jpg"
+            src="https://woove.mx/assets/files/products/img/9578/woove_ETIQMAYLAR_1700609668_2.png"
             alt="Taza personalizada"
           />
         </div>

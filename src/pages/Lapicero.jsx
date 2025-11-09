@@ -19,11 +19,11 @@ const Lapicero = () => {
     const product = {
       id: `playera-${selectedColor}-${selectedSize}`,
       name: 'Taza Personalizada',
-      price: 60.00,
+      price: 15.00,
       color: selectedColor,
       size: selectedSize,
       quantity: quantity,
-      image: 'https://m.media-amazon.com/images/I/61-gPGG7umL._UF894,1000_QL80_.jpg',
+      image: 'https://http2.mlstatic.com/D_NQ_NP_802167-MLM72598845441_102023-O-lapicero-personalizado-serigrafia-basico-publicidad-100pzas.webp',
       category: 'playera'
     };
     
@@ -46,19 +46,19 @@ const Lapicero = () => {
         <h1>Contrapunto Creativos</h1>
       </header>
 
-      <div className="container-title">TAZA</div>
+      <div className="container-title">LAPICERO</div>
 
       <main>
         <div className="container-img">
           <img
-            src="https://m.media-amazon.com/images/I/61-gPGG7umL._UF894,1000_QL80_.jpg"
+            src="https://http2.mlstatic.com/D_NQ_NP_802167-MLM72598845441_102023-O-lapicero-personalizado-serigrafia-basico-publicidad-100pzas.webp"
             alt="Taza personalizada"
           />
         </div>
         
         <div className="container-info-product">
           <div className="container-price">
-            <span>$60.00 MXN</span>
+            <span>$15.00 MXN</span>
           </div>
 
           <div className="container-details-product">
@@ -73,14 +73,14 @@ const Lapicero = () => {
                 <option value="">Escoge una opción</option>
                 <option value="rojo">Rojo</option>
                 <option value="blanco">Blanco</option>
-                <option value="beige">Beige</option>
+                <option value="beige">Rosa</option>
                 <option value="negro">Negro</option>
                 <option value="azul">Azul</option>
               </select>
             </div>
             
             <div className="form-group">
-              <label htmlFor="size">Talla</label>
+              <label htmlFor="size">Tinta</label>
               <select 
                 name="size" 
                 id="size"
@@ -88,11 +88,9 @@ const Lapicero = () => {
                 onChange={(e) => setSelectedSize(e.target.value)}
               >
                 <option value="">Escoge una opción</option>
-                <option value="xch">XCH</option>
-                <option value="ch">CH</option>
-                <option value="m">M</option>
-                <option value="g">G</option>
-                <option value="xg">XG</option>
+                <option value="xch">Negra</option>
+                <option value="ch">Azul</option>
+
               </select>
             </div>
 
@@ -133,11 +131,10 @@ const Lapicero = () => {
             
             {descriptionOpen && (
               <div className="text-description">
-                <p><strong>Playera 100% Algodón</strong></p>
-                <p>• Impresión a todo color tamaño A4</p>
-                <p>• Material: 100% algodón premium</p>
-                <p>• Colores vibrantes y duraderos</p>
-                <p>• Lavable y resistente</p>
+                <p><strong>Lapicero personlaizado </strong></p>
+                <p>• Impresión a una tinta</p>
+                <p>• Material: 100% plástico</p>
+
               </div>
             )}
           </div>

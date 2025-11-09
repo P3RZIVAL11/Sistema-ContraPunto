@@ -41,10 +41,10 @@ const Footer = () => {
         <div className="link">
           <h3>Redes Sociales</h3>
           <ul>
-            <li><a href="#">Facebook</a></li>
-            <li><a href="#">Instagram</a></li>
+            <li><a href="https://www.facebook.com/profile.php?id=100057400813108">Facebook</a></li>
+            <li><a href="https://www.instagram.com/contrapunto_creativos/">Instagram</a></li>
             <li><a href="#">WhatsApp</a></li>
-            <li><a href="#">Twitter</a></li>
+            <li><a href="https://www.tiktok.com/@contrapuntocreativos?_t=ZS-90aNukSqdtv&_r=1">Tiktok</a></li>
           </ul>
         </div>
       </div>

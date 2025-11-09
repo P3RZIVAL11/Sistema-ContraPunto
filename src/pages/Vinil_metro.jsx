@@ -23,7 +23,7 @@ const Vinil_metro= () => {
       color: selectedColor,
       size: selectedSize,
       quantity: quantity,
-      image: 'https://m.media-amazon.com/images/I/61-gPGG7umL._UF894,1000_QL80_.jpg',
+      image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRHdZMXku5fLNpFoxIu9O48nZHnGqUI3D_vg&s',
       category: 'playera'
     };
     
@@ -51,7 +51,7 @@ const Vinil_metro= () => {
       <main>
         <div className="container-img">
           <img
-            src="https://m.media-amazon.com/images/I/61-gPGG7umL._UF894,1000_QL80_.jpg"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRHdZMXku5fLNpFoxIu9O48nZHnGqUI3D_vg&s"
             alt="Taza personalizada"
           />
         </div>

@@ -23,7 +23,7 @@ const MousePad = () => {
       color: selectedColor,
       size: selectedSize,
       quantity: quantity,
-      image: 'https://m.media-amazon.com/images/I/61-gPGG7umL._UF894,1000_QL80_.jpg',
+      image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTczHPC3SiwHs2fr8YzViJFutHdYPIfpe4tfg&s',
       category: 'playera'
     };
     
@@ -51,7 +51,7 @@ const MousePad = () => {
       <main>
         <div className="container-img">
           <img
-            src="https://m.media-amazon.com/images/I/61-gPGG7umL._UF894,1000_QL80_.jpg"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTczHPC3SiwHs2fr8YzViJFutHdYPIfpe4tfg&s"
             alt="Taza personalizada"
           />
         </div>

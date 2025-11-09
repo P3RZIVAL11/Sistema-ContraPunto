@@ -23,7 +23,7 @@ const Menu = () => {
       color: selectedColor,
       size: selectedSize,
       quantity: quantity,
-      image: 'https://m.media-amazon.com/images/I/61-gPGG7umL._UF894,1000_QL80_.jpg',
+      image: 'https://printpv.com/web/image/product.template/927/image_1024?unique=82a26b7',
       category: 'playera'
     };
     
@@ -46,12 +46,12 @@ const Menu = () => {
         <h1>Contrapunto Creativos</h1>
       </header>
 
-      <div className="container-title">TAZA</div>
+      <div className="container-title">MENÚ</div>
 
       <main>
         <div className="container-img">
           <img
-            src="https://m.media-amazon.com/images/I/61-gPGG7umL._UF894,1000_QL80_.jpg"
+            src="https://printpv.com/web/image/product.template/927/image_1024?unique=82a26b7"
             alt="Taza personalizada"
           />
         </div>
@@ -133,11 +133,11 @@ const Menu = () => {
             
             {descriptionOpen && (
               <div className="text-description">
-                <p><strong>Playera 100% Algodón</strong></p>
-                <p>• Impresión a todo color tamaño A4</p>
-                <p>• Material: 100% algodón premium</p>
+                <p><strong>MENÚ</strong></p>
+                <p>• Impresión a todo color tamañO tabloide</p>
+                <p>• Material: Sulfatada laminado</p>
                 <p>• Colores vibrantes y duraderos</p>
-                <p>• Lavable y resistente</p>
+                <p>• Resistente</p>
               </div>
             )}
           </div>

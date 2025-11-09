@@ -23,7 +23,7 @@ const Holografica = () => {
       color: selectedColor,
       size: selectedSize,
       quantity: quantity,
-      image: 'https://m.media-amazon.com/images/I/61-gPGG7umL._UF894,1000_QL80_.jpg',
+      image: 'https://personalizadosgdl.com/wp-content/uploads/2025/03/irisprintimpresiondigitalgranformatoaltacalidadqueretaromexicoqroimprentaimprimedisenosproyectosimpresospersonalizadoidentidaddemarcapublicidadstickersadhesivovinilholografico.webp',
       category: 'playera'
     };
     
@@ -51,14 +51,14 @@ const Holografica = () => {
       <main>
         <div className="container-img">
           <img
-            src="https://m.media-amazon.com/images/I/61-gPGG7umL._UF894,1000_QL80_.jpg"
+            src="https://personalizadosgdl.com/wp-content/uploads/2025/03/irisprintimpresiondigitalgranformatoaltacalidadqueretaromexicoqroimprentaimprimedisenosproyectosimpresospersonalizadoidentidaddemarcapublicidadstickersadhesivovinilholografico.webp"
             alt="Taza personalizada"
           />
         </div>
         
         <div className="container-info-product">
           <div className="container-price">
-            <span>$60.00 MXN</span>
+            <span>$80.00 MXN</span>
           </div>
 
           <div className="container-details-product">
@@ -80,7 +80,7 @@ const Holografica = () => {
             </div>
             
             <div className="form-group">
-              <label htmlFor="size">Talla</label>
+              <label htmlFor="size">Piezas</label>
               <select 
                 name="size" 
                 id="size"

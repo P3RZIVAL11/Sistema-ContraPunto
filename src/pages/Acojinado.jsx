@@ -23,7 +23,7 @@ const Acojinado = () => {
       color: selectedColor,
       size: selectedSize,
       quantity: quantity,
-      image: 'https://m.media-amazon.com/images/I/51xFSTuYksL._AC_SY879_.jpg',
+      image: 'https://monlemonet.cl/wp-content/uploads/2025/07/Cuadrado-Regalos-Web-_2_.webp',
       category: 'playera'
     };
     console.log("product:");
@@ -52,7 +52,7 @@ const Acojinado = () => {
       <main>
         <div className="container-img">
           <img
-            src="https://m.media-amazon.com/images/I/51xFSTuYksL._AC_SY879_.jpg"
+            src="https://monlemonet.cl/wp-content/uploads/2025/07/Cuadrado-Regalos-Web-_2_.webp"
             alt="Taza personalizada"
           />
         </div>

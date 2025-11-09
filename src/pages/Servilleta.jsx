@@ -23,7 +23,7 @@ const Servilleta = () => {
       color: selectedColor,
       size: selectedSize,
       quantity: quantity,
-      image: 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80',
+      image: 'https://http2.mlstatic.com/D_NQ_NP_743170-MLM69790847893_062023-O.webp',
       category: 'sudadera'
     };
     
@@ -51,7 +51,7 @@ const Servilleta = () => {
       <main>
         <div className="container-img">
           <img
-            src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+            src="https://http2.mlstatic.com/D_NQ_NP_743170-MLM69790847893_062023-O.webp"
             alt="Sudadera personalizada"
           />
         </div>

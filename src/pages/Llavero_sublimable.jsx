@@ -23,7 +23,7 @@ const Llavero_sublimable = () => {
       color: selectedColor,
       size: selectedSize,
       quantity: quantity,
-      image: 'https://m.media-amazon.com/images/I/61-gPGG7umL._UF894,1000_QL80_.jpg',
+      image: 'https://sublimacionjasel.com.mx/wp-content/uploads/2023/08/llavero-sublimacion.webp',
       category: 'playera'
     };
     
@@ -46,12 +46,12 @@ const Llavero_sublimable = () => {
         <h1>Contrapunto Creativos</h1>
       </header>
 
-      <div className="container-title">TAZA</div>
+      <div className="container-title">LLAVERO SUBLIMABLE</div>
 
       <main>
         <div className="container-img">
           <img
-            src="https://m.media-amazon.com/images/I/61-gPGG7umL._UF894,1000_QL80_.jpg"
+            src="https://sublimacionjasel.com.mx/wp-content/uploads/2023/08/llavero-sublimacion.webp"
             alt="Taza personalizada"
           />
         </div>
@@ -63,7 +63,7 @@ const Llavero_sublimable = () => {
 
           <div className="container-details-product">
             <div className="form-group">
-              <label htmlFor="colour">Color</label>
+              <label htmlFor="colour">Material</label>
               <select 
                 name="colour" 
                 id="colour"
@@ -71,16 +71,14 @@ const Llavero_sublimable = () => {
                 onChange={(e) => setSelectedColor(e.target.value)}
               >
                 <option value="">Escoge una opción</option>
-                <option value="rojo">Rojo</option>
-                <option value="blanco">Blanco</option>
-                <option value="beige">Beige</option>
-                <option value="negro">Negro</option>
-                <option value="azul">Azul</option>
+                <option value="rojo">Acero</option>
+                <option value="blanco">MDF</option>
+               
               </select>
             </div>
             
             <div className="form-group">
-              <label htmlFor="size">Talla</label>
+              <label htmlFor="size">Forma</label>
               <select 
                 name="size" 
                 id="size"
@@ -88,11 +86,11 @@ const Llavero_sublimable = () => {
                 onChange={(e) => setSelectedSize(e.target.value)}
               >
                 <option value="">Escoge una opción</option>
-                <option value="xch">XCH</option>
-                <option value="ch">CH</option>
-                <option value="m">M</option>
-                <option value="g">G</option>
-                <option value="xg">XG</option>
+                <option value="xch">Corazón</option>
+                <option value="ch">Círculo</option>
+                <option value="m">Cuadrado</option>
+                <option value="g">Rectángulo</option>
+               
               </select>
             </div>
 
@@ -133,11 +131,10 @@ const Llavero_sublimable = () => {
             
             {descriptionOpen && (
               <div className="text-description">
-                <p><strong>Playera 100% Algodón</strong></p>
-                <p>• Impresión a todo color tamaño A4</p>
-                <p>• Material: 100% algodón premium</p>
+                <p><strong>Llavero sublimable</strong></p>
+                <p>• Impresión a todo color</p>
                 <p>• Colores vibrantes y duraderos</p>
-                <p>• Lavable y resistente</p>
+                <p>• Resistente</p>
               </div>
             )}
           </div>

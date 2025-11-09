@@ -23,7 +23,7 @@ const Cilindro = () => {
       color: selectedColor,
       size: selectedSize,
       quantity: quantity,
-      image: 'https://m.media-amazon.com/images/I/61-gPGG7umL._UF894,1000_QL80_.jpg',
+      image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd6GCJO-re0vh7FlmcpioXjSVfjyryxiAxfQ&s',
       category: 'playera'
     };
     
@@ -51,7 +51,7 @@ const Cilindro = () => {
       <main>
         <div className="container-img">
           <img
-            src="https://m.media-amazon.com/images/I/61-gPGG7umL._UF894,1000_QL80_.jpg"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd6GCJO-re0vh7FlmcpioXjSVfjyryxiAxfQ&s"
             alt="Taza personalizada"
           />
         </div>
@@ -73,14 +73,14 @@ const Cilindro = () => {
                 <option value="">Escoge una opción</option>
                 <option value="rojo">Rojo</option>
                 <option value="blanco">Blanco</option>
-                <option value="beige">Beige</option>
+                <option value="beige">Verde</option>
                 <option value="negro">Negro</option>
                 <option value="azul">Azul</option>
               </select>
             </div>
             
             <div className="form-group">
-              <label htmlFor="size">Talla</label>
+              <label htmlFor="size">Piezas</label>
               <select 
                 name="size" 
                 id="size"
@@ -88,11 +88,9 @@ const Cilindro = () => {
                 onChange={(e) => setSelectedSize(e.target.value)}
               >
                 <option value="">Escoge una opción</option>
-                <option value="xch">XCH</option>
-                <option value="ch">CH</option>
-                <option value="m">M</option>
-                <option value="g">G</option>
-                <option value="xg">XG</option>
+                <option value="xch">10 piezas</option>
+                <option value="ch">20 Piezas</option>
+               
               </select>
             </div>
 
@@ -133,10 +131,10 @@ const Cilindro = () => {
             
             {descriptionOpen && (
               <div className="text-description">
-                <p><strong>Playera 100% Algodón</strong></p>
-                <p>• Impresión a todo color tamaño A4</p>
-                <p>• Material: 100% algodón premium</p>
-                <p>• Colores vibrantes y duraderos</p>
+                <p><strong>Cilindro Básico</strong></p>
+                <p>• Impresión a un color en serigrafía</p>
+                <p>• Material: 100% plástico</p>
+                <p>• Capacidad: 1 Litro</p>
                 <p>• Lavable y resistente</p>
               </div>
             )}
@@ -156,7 +154,7 @@ const Cilindro = () => {
                 <p>• El tipo de impresión varía de acuerdo al diseño</p>
                 <p>• Tiempo de producción: 2-3 días hábiles</p>
                 <p>• Envíos disponibles a toda la república</p>
-                <p>• Personalización mínima: 5 piezas</p>
+                <p>• Personalización mínima: 10 piezas</p>
               </div>
             )}
           </div>
