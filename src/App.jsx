@@ -136,7 +136,16 @@ function AppLayout({ children }) {
     </CartProvider>
   );
 }
+function AppLayoutV2({ children }) {
+  const [isCartOpen, setIsCartOpen] = useState(false);
 
+  return (
+    <CartProvider>
+      <Header isCartOpen={isCartOpen} setIsCartOpen={setIsCartOpen} />
+      {children}
+    </CartProvider>
+  );
+}
 // router
 const router = createBrowserRouter([
   {
@@ -405,9 +414,9 @@ const router = createBrowserRouter([
   {
     path: "/viewer",
     element:(    
-      <AppLayout>
+      <AppLayoutV2>
         <Viewer />
-      </AppLayout>
+      </AppLayoutV2>
   )
   },
 

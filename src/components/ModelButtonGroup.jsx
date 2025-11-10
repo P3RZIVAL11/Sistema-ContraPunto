@@ -106,7 +106,16 @@ export default function ModelButtonGroup({ sceneState, setSceneState, loadModel,
           <button
               key={name}
               className={`model-button ${color}`}
-              onClick={() => loadModel(`/models/${name}.glb`, sceneState, setSceneState,setToastMessage)}
+              onClick={() => {
+              const path = variants.original;
+              loadModel(path, sceneState, setSceneState, setToastMessage);
+
+              setSceneState((prev) => ({
+                ...prev,
+                currentModelPath: path,
+                currentModelName: label,
+              }));
+            }}
           >
             <FontAwesomeIcon icon={icon} />
             {label}
@@ -117,8 +126,14 @@ export default function ModelButtonGroup({ sceneState, setSceneState, loadModel,
               className="variant-indicator"
               title="Versión"
               onClick={(e) => {
-                e.stopPropagation(); // evita que se dispare el botón principal
+                e.stopPropagation();
                 loadModel(variants.black, sceneState, setSceneState, setToastMessage);
+
+                setSceneState((prev) => ({
+                  ...prev,
+                  currentModelPath: variants.black,
+                  currentModelName: label,
+                }));
               }}
             />
           )}

@@ -6,6 +6,7 @@ import CarritoPDF from './CarritoPDF';
 const CartModal = ({ isOpen, onClose, cartItems, clearCart }) => {
   if (!isOpen) return null;
 
+
   return (
     <div className="carrito-modal open" style={{ display: 'block' }}>
       <div style={{ padding: '20px' }}>
@@ -15,12 +16,12 @@ const CartModal = ({ isOpen, onClose, cartItems, clearCart }) => {
           borderBottom: '2px solid var(--primary-color)',
           paddingBottom: '10px'
         }}>
-          Carrito de Compras
+          Canasta de Compras
         </h3>
         
         {cartItems.length === 0 ? (
           <p className="empty-cart" style={{ color: '#dcdcdc' }}>
-            El carrito está vacío
+            La Canasta está vacía
           </p>
         ) : (
           <div>
@@ -58,7 +59,7 @@ const CartModal = ({ isOpen, onClose, cartItems, clearCart }) => {
                   marginRight: '10px'
                 }}
               >
-                Vaciar Carrito
+                Vaciar Cesta
               </button>
               <button 
                 onClick={onClose}
@@ -75,7 +76,31 @@ const CartModal = ({ isOpen, onClose, cartItems, clearCart }) => {
                 Cerrar
               </button>
 
-              <PDFDownloadLink
+              <a
+                href={`https://api.whatsapp.com/send?phone=522381111160&text=${encodeURIComponent(
+                  `Hola, quiero confirmar mi pedido:\n\n${cartItems
+                    .map((item) => `• ${item.name} x${item.quantity} = $${(item.price * item.quantity).toFixed(2)}`)
+                    .join("\n")}\n\nTotal: $${cartItems.reduce((acc, item) => acc + item.price * item.quantity, 0).toFixed(2)}`
+                )}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  background: 'var(--primary-color)',
+                  color: 'white',
+                  border: 'none',
+                  padding: '10px 20px',
+                  borderRadius: '5px',
+                  cursor: 'pointer',
+                  marginRight: '10px',
+                  textDecoration: 'none',
+                  fontWeight: 'bold'
+                }}
+              >
+                Enviar por WhatsApp
+              </a>
+
+
+              {/*<PDFDownloadLink
                 document={<CarritoPDF cartItems={cartItems} />}
                 fileName="carrito.pdf"
                 style={{
@@ -89,7 +114,7 @@ const CartModal = ({ isOpen, onClose, cartItems, clearCart }) => {
                 }}
               >
                 {({ loading }) => loading ? 'Generando PDF...' : 'Descargar PDF'}
-              </PDFDownloadLink>
+              </PDFDownloadLink>*/}
             </div>
           </div>
         )}
