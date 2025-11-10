@@ -9,7 +9,7 @@ const Header = ({ isCartOpen, setIsCartOpen }) => {
   const [scrolled, setScrolled] = useState(false);
   const location = useLocation();
 
-
+  // Efecto que detecta el scroll y actualiza el estado 'scrolled' para aplicar estilos dinámicos
   useEffect(() => {
     const handleScroll = () => {
       const isScrolled = window.scrollY > 50;
@@ -20,13 +20,14 @@ const Header = ({ isCartOpen, setIsCartOpen }) => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  // Cerrar men al cambiar de ruta
+  // Efecto que cierra el menú móvil automáticamente al cambiar de ruta
   useEffect(() => {
     setIsMenuOpen(false);
   }, [location]);
 
   return (
     <header className="header">
+      {/* Contenedor principal del menú con clase dinámica según el scroll */}
       <div className={`menu container ${scrolled ? 'scrolled' : ''}`}>
         {/* Logo */}
         <Link to="/" className="logo">Contrapunto Creativos</Link>
@@ -81,7 +82,7 @@ const Header = ({ isCartOpen, setIsCartOpen }) => {
           <ul>
             <li className="submenu">
               <img
-                src="/src/assets/images/car.svg"
+                src="/src/assets/images/cesta.png"
                 id="img-carrito"
                 alt="carrito"
                 className="menu-icono"

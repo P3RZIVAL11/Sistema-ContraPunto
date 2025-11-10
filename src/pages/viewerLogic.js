@@ -101,17 +101,27 @@ export function applyTexture(e, sceneState,setToastMessage) {
   const file = e.target.files[0];
   if (!file || !sceneState.model) return;
   console.log("FILE: "+file)
+  //•Se genera una URL temporal para acceder al archivo local sin necesidad de subirlo a un servidor.
   const url = URL.createObjectURL(file);
   console.log("URL: "+url)
+
+  //Se utiliza THREE.TextureLoader para cargar la imagen como textura. El callback dentro de load se ejecuta cuando la textura ha sido cargada exitosamente.
   const texture = new THREE.TextureLoader().load(url, () => {
 
+    //Se desactiva el volteo vertical de la textura.
     texture.flipY = false; 
+
+    //Se recorre todo el árbol de nodos del modelo 3D. Solo se procesan los nodos que son mallas (isMesh)
     sceneState.model.traverse((child) => {
       if (child.isMesh) {
         console.log("NAME: "+child.name)
+
+        //Se normaliza el acceso a los materiales: algunos modelos tienen múltiples materiales por malla, otros solo uno.
         const materials = Array.isArray(child.material)
           ? child.material
           : [child.material];
+
+        //Se recorre cada material y se verifica si su nombre es "Material_Imagen".
         materials.forEach((mat) => {
           console.log("Material:", mat.name, "Tipo:", mat.type);
           if (mat.name === "Material_Imagen") {
