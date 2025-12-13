@@ -51,7 +51,7 @@ const Taza = () => {
       <main>
         <div className="container-img">
           <img
-            src="https://scontent.fpbc2-4.fna.fbcdn.net/v/t39.30808-6/483486583_1125382799385070_6570163565770692758_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeE-ptBDaDW9pHUafmtAvtPQvgIDDUSlIR--AgMNRKUhHyy99l9khg1DhZ66I-kilOsPbM9XoB3vinw4z-8aKUpl&_nc_ohc=q7zVQfky1ZUQ7kNvwFS9K2E&_nc_oc=AdkxrIV_d69fvEECVBxaUKbcQVhOCb0OsHGlwS-EbFx2GJmOBf9J0zi4breWzhO7G3XjdY0e7KD2e2ofjwr41X2b&_nc_zt=23&_nc_ht=scontent.fpbc2-4.fna&_nc_gid=1daWLO9mw0AzEwkcXdeE8w&oh=00_AfcNiJUhaMzYQRDYXLTFpGXwTFfcCR8IcxEDUswqHezSiQ&oe=68E771F2"
+            src="https://m.media-amazon.com/images/I/61-gPGG7umL._UF894,1000_QL80_.jpg"
             alt="Taza personalizada"
           />
         </div>
